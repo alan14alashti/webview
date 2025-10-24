@@ -1,0 +1,27 @@
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('assets/IRANSansWeb.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('assets/IRANSansWeb_Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+html[dir="rtl"] body {
+  font-family: 'MyFont', sans-serif!important;
+  height: 100vh
+}
+
+#app {
+    height: 100%
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
